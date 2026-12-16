@@ -27,4 +27,4 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - uses: hle-world/hle-client/.github/actions/docs-guard@a03ac313bd480b6683850fba3a1e050eae155536  # hle-client#201
+      - uses: hle-world/hle-client/.github/actions/docs-guard@6a783ac4482817f743164cd5f21517030c10acb3  # hle-client#201
